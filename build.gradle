@@ -16,6 +16,6 @@ tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompilationTask).configur
   compilerOptions {
     freeCompilerArgs.add('-nowarn')
     freeCompilerArgs.add('-language-version')
-    freeCompilerArgs.add('2.0')
+    freeCompilerArgs.add('2.5')
   }
 }

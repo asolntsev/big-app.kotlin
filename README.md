@@ -75,3 +75,10 @@ The following times are measured on MacBook Pro M1 2021:
 * Kotlin 2.2.21:          `BUILD SUCCESSFUL in 49s`
 * Kotlin 2.3.0:           `BUILD SUCCESSFUL in 48s`
 * Kotlin 2.3.10:          `BUILD SUCCESSFUL in 42s`
+* Kotlin 2.3.20:          `BUILD SUCCESSFUL in 44s`
+* Kotlin 2.3.21:          `BUILD SUCCESSFUL in 45s`
+* Kotlin 2.4.0:           `BUILD SUCCESSFUL in 43s`
+* Kotlin 2.4.10:          `BUILD SUCCESSFUL in 50s`
+* Kotlin 2.4.20:          `BUILD SUCCESSFUL in 45s`
+* Kotlin 2.4.21:          `BUILD SUCCESSFUL in 43s`
+* Kotlin 2.5.0:           `BUILD SUCCESSFUL in 44s`
